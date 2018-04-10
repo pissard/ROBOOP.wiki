@@ -2,8 +2,8 @@
 
 * [[README]]
 
-* Documentation in pdf format 
+* Documentation in [pdf format](uploads/robot.pdf)
 
-* Install instructions in pdf format
+* Install instructions in [pdf format](uploads/install.pdf)
 
 * FAQ
